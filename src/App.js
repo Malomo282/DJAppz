@@ -344,7 +344,7 @@ function ServicesSection() {
 function CampaignsSection() {
   const isMobile = useIsMobile();
   const videos = [
-    { id: "C8qxf_vxz8A", title: "Promo 1", type: "short" },
+    { id: "KY84eA_aM98", title: "Promo 1", type: "short" },
     { id: "OOB4K2lTrxQ", title: "Promo 2", type: "short" },
     { id: "tcQXc_Lp8yE", title: "Showreel: a demo of my performance range", type: "video" },
   ];
